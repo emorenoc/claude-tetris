@@ -59,4 +59,6 @@ jobs:
                **Riesgos / qué verificar**: efectos secundarios y cómo probar el arreglo en el navegador.
                **Preguntas abiertas**: solo si el issue es ambiguo o falta información.
 
+               El comentario debe estar escrito en formato Markdown válido (GitHub Flavored Markdown) para que GitHub lo renderice correctamente: usa encabezados `##`, negritas con `**`, listas con `-`, código en línea con comillas invertidas (`) y bloques de código con triple comilla invertida indicando el lenguaje (```js). Las referencias `archivo:línea` van en código en línea. Al pasar el texto con `--body`, usa saltos de línea reales dentro del texto (no secuencias literales `\n`) para que el Markdown no se rompa.
+
             Reglas estrictas: no modifiques archivos, no crees ramas ni PRs, no edites el título ni el cuerpo del issue, y no escribas la mención "@claude" en ningún comentario.
